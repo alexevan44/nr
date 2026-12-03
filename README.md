@@ -16,8 +16,10 @@ tradebook/
   ui.js           navigation, slide-in trade form, filters toggle, theme, shortcuts
   schema.sql      database table for cloud sync
   README.md
-```
 
+```
+LIVE DEMO
+https://alexevan44.github.io/nr/
 ## Features
 - Bank-style balance card with animated balance, hide balance (key B), today and monthly change, return, quick actions and a recent activity statement
 - Five views: Dashboard, Journal, Calendar and Tools
